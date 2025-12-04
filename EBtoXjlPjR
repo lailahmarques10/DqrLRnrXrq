@@ -1,0 +1,12 @@
+import random
+
+digits = [1, 2, 3, 4, 5, 6, 7, 8, 9, 0]
+letters = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j']
+
+random_nums = random.choices(digits, k=10)
+random_letters = random.choices(letters, k=10)
+
+combined = [str(num) + letter for num, letter in zip(random_nums, random_letters)]
+
+for value in combined:
+    print(value)
